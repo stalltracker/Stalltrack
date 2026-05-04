@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\nodejs\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:APPDATA\\\\npm\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:LOCALAPPDATA\\\\Programs\\\\nodejs\" -ErrorAction SilentlyContinue; where.exe node 2>&1; where.exe npm 2>&1)",
+      "PowerShell(ls \"$env:APPDATA\\\\\" | Select-Object Name; ls \"$env:LOCALAPPDATA\\\\\" | Select-Object Name | Where-Object { $_.Name -match 'node|nvm|fnm|volta' })",
+      "PowerShell(Rename-Item \"C:\\\\Users\\\\Lenovo\\\\Documents\\\\stalltrack\\\\client\\\\src\\\\hooks\\\\useAuth.js\" \"useAuth.jsx\" -Force)",
+      "Bash(npm run *)",
+      "Read(//c/Users/Lenovo/AppData/Local/Temp/claude/C--Users-Lenovo-Documents-stalltrack/65c60625-f5a2-4685-b2b0-c52aa089afaa/tasks/**)",
+      "Bash(netstat -ano)",
+      "PowerShell(Stop-Process -Id 7512 -Force)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "Bash(git config *)"
+    ]
+  }
+}
